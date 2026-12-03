@@ -1,8 +1,8 @@
-
 use_default_settings: true
 
 general:
   instance_name: "NOVA Premium Search"
+  contact_url: "https://github.com/ili-hsr/nova-premium-search/issues"
 
 search:
   safe_search: 1
