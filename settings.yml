@@ -15,7 +15,7 @@ server:
   base_url: "https://nova-premium-search.onrender.com"
   bind_address: "0.0.0.0"
   port: 10000
-  limiter: false
+  limiter: true
 
 engines:
   - name: duckduckgo
@@ -28,3 +28,5 @@ engines:
     disabled: false
   - name: qwant
     disabled: false
+valkey:
+  url: valkey://red-dc9igspksfps73avfup0:6379/0
